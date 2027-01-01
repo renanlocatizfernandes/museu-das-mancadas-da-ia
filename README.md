@@ -19,4 +19,6 @@ O acervo inteiro fica em `acervo.json`. A página é um arquivo só, sem bibliot
 
 Feito por [Renan Locatiz Fernandes](https://github.com/renanlocatizfernandes), com ajuda de IA e conferência nas fontes.
 
+Licença [MIT](LICENSE): pode usar, copiar e mudar.
+
 **In English:** a small museum of real AI blunders, in Portuguese, each with its source and a lesson.
