@@ -1,0 +1,34 @@
+name: Doar uma mancada
+description: Um erro absurdo da IA, seu ou que saiu na imprensa
+title: "Mancada: "
+labels: ["doação"]
+body:
+  - type: input
+    id: ia
+    attributes: { label: Qual IA foi, e quando? }
+    validations: { required: true }
+  - type: textarea
+    id: pedido
+    attributes: { label: O que foi pedido? }
+    validations: { required: true }
+  - type: textarea
+    id: mancada
+    attributes: { label: O que ela fez? }
+    validations: { required: true }
+  - type: textarea
+    id: licao
+    attributes: { label: O que você aprendeu? }
+    validations: { required: true }
+  - type: input
+    id: fonte
+    attributes: { label: Fonte, description: "Link da notícia ou da conversa compartilhada. Sem link, não há como conferir." }
+    validations: { required: true }
+  - type: checkboxes
+    id: cuidado
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: Tirei nomes, contatos, senhas e qualquer dado de outras pessoas.
+          required: true
+        - label: Aceito que o museu resuma e publique este relato.
+          required: true
